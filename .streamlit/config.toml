@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#2A7DC9"
+backgroundColor = "#F4FAFC"
+secondaryBackgroundColor = "#E6F4F7"
+textColor = "#1F2D3D"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Solo esta computadora: sin esto Streamlit escucha en 0.0.0.0 y cualquier
+# equipo de la misma red (p. ej. el Wi-Fi de la universidad) puede abrir la app.
+# Además, el micrófono del navegador solo funciona en localhost o con HTTPS.
+address = "127.0.0.1"
+# Valores por defecto de Streamlit, explícitos para que nadie los apague.
+enableXsrfProtection = true
+enableCORS = true
+
+[client]
+# El navegador muestra solo el tipo de error, no la traza con rutas de archivos;
+# la traza completa sigue saliendo en la terminal.
+showErrorDetails = "type"
+toolbarMode = "minimal"

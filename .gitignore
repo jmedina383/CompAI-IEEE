@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Entornos y secretos locales
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Salidas locales: conservar el CSV de pruebas versionado en tests/data/
+resultados/
+results/
+dist/
+*.zip
+*.log
+*.sqlite
+*.sqlite3
+
+# Modelos de voz descargados (Whisper, Piper): pesan cientos de MB
+models/
+
+# Documentación generada por Doxygen (doxygen Doxyfile)
+docs/api/

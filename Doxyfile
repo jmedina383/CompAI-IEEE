@@ -1,0 +1,61 @@
+# Doxygen configuration for CompAI.
+# Generate the docs with:  doxygen Doxyfile
+# Output: docs/api/html/index.html (ignored by git).
+# Only the settings that differ from the Doxygen defaults are listed here.
+
+# --- Project ---
+PROJECT_NAME           = "CompAI"
+PROJECT_BRIEF          = "Prototipo académico de apoyo conversacional"
+OUTPUT_DIRECTORY       = docs/api
+OUTPUT_LANGUAGE        = English
+
+# --- Input ---
+# Application code only; tests are not part of the API docs.
+INPUT                  = README.md \
+                         docs/diagrams.md \
+                         main.py \
+                         streamlit_app.py \
+                         evaluate_scenarios.py \
+                         conversation \
+                         core \
+                         distress \
+                         llm \
+                         safety \
+                         techniques \
+                         voice \
+                         tools
+FILE_PATTERNS          = *.py
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+MARKDOWN_ID_STYLE      = GITHUB
+
+# --- Python ---
+# Read @brief, @param and @return inside normal """docstrings""".
+PYTHON_DOCSTRING       = NO
+OPTIMIZE_OUTPUT_JAVA   = YES
+
+# --- What to extract ---
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+JAVADOC_AUTOBRIEF      = YES
+
+# --- Output ---
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+HAVE_DOT               = NO
+SOURCE_BROWSER         = YES
+GENERATE_TREEVIEW      = YES
+
+# --- Warnings ---
+QUIET                  = YES
+WARN_IF_DOC_ERROR      = YES
+# Off on purpose:
+# - Doxygen's Python parser lists every later "self.x = ..." in a method as a
+#   second, undocumented copy of a field that is already documented.
+# - @return is only written when a function returns a value, so "-> None"
+#   functions would always warn.
+# With EXTRACT_ALL = NO those undocumented copies are left out of the output.
+WARN_IF_UNDOCUMENTED   = NO
+WARN_NO_PARAMDOC       = NO

@@ -1,0 +1,73 @@
+/* CompAI — paleta tomada del logo: azul #3B9AE8 / #6EC2E9, menta #84DBC3 / #C8F2D8, azul marino #243447 */
+:root {
+  --c-blue: #2A7DC9; --c-blue-soft: #6EC2E9; --c-mint: #84DBC3; --c-mint-soft: #C8F2D8;
+  --c-navy: #243447; --c-ink: #1F2D3D; --c-muted: #5B6B7B; --c-bg: #F4FAFC; --c-card: #FFFFFF;
+  --c-line: #D6E8EE; --c-warm: #FFF4E5; --c-warm-line: #F2B35E;
+}
+.stApp { background: radial-gradient(1200px 500px at 85% -10%, #E3F6EE 0%, rgba(227,246,238,0) 60%),
+                     radial-gradient(900px 500px at -10% 0%, #E1F1FC 0%, rgba(225,241,252,0) 55%), var(--c-bg); }
+.block-container { max-width: 820px; padding-top: 1.4rem; padding-bottom: 7rem; }
+header[data-testid="stHeader"] { background: transparent; }
+h1, h2, h3 { color: var(--c-navy); letter-spacing: -0.01em; }
+
+/* Encabezado */
+.hero { display: flex; align-items: center; gap: 18px; padding: 16px 20px; margin-bottom: 14px;
+        background: var(--c-card); border: 1px solid var(--c-line); border-radius: 20px;
+        box-shadow: 0 6px 24px rgba(36, 52, 71, 0.06); }
+.hero img { width: 76px; height: 76px; flex: none; }
+.hero h1 { margin: 0; font-size: 1.7rem; line-height: 1.1; padding: 0; }
+.hero .tagline { margin: 4px 0 0; color: var(--c-muted); font-size: 0.95rem; }
+.notice { font-size: 0.8rem; color: var(--c-muted); background: rgba(255,255,255,0.7);
+          border: 1px dashed var(--c-line); border-radius: 12px; padding: 8px 12px; margin-bottom: 14px; }
+
+/* Mensajes */
+[data-testid="stChatMessage"] { background: var(--c-card); border: 1px solid var(--c-line);
+        border-radius: 18px; padding: 12px 16px; margin-bottom: 12px;
+        box-shadow: 0 2px 10px rgba(36, 52, 71, 0.04); align-items: flex-start; }
+[data-testid="stChatMessage"]:has([aria-label*="from user"]) {
+        background: linear-gradient(135deg, #E4F3FD 0%, #E3F7F0 100%); border-color: #CBE6F3; }
+[data-testid="stChatMessage"]:has([aria-label*="from assistant"]) { border-left: 4px solid var(--c-mint); }
+[data-testid="stChatMessageAvatarImage"] { width: 2.9rem; height: 2.9rem; object-fit: contain; background: transparent; }
+.msg-text { white-space: pre-wrap; word-wrap: break-word; line-height: 1.55; color: var(--c-ink); font-size: 1rem; }
+
+/* Etiquetas de origen */
+.pill { display: inline-block; margin-top: 8px; padding: 2px 10px; font-size: 0.74rem; font-weight: 600;
+        border-radius: 999px; background: var(--c-mint-soft); color: #1D5C4B; }
+.pill.safety { background: var(--c-warm); color: #8A5300; border: 1px solid var(--c-warm-line); }
+.pill.limited { background: #EDEFF2; color: #44505E; }
+
+/* Bienvenida y sugerencias */
+.welcome { color: var(--c-ink); line-height: 1.55; }
+.welcome b { color: var(--c-navy); }
+.stButton > button { border-radius: 999px; border: 1px solid var(--c-line); background: var(--c-card);
+        color: var(--c-navy); font-weight: 600; transition: all .15s ease; }
+.stButton > button:hover { border-color: var(--c-blue-soft); background: #EAF6FD; color: var(--c-blue); }
+
+/* Apoyo humano disponible (sesiones con protocolo activo) */
+.support-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 12px 16px;
+        margin: 6px 0 12px; border-radius: 16px; background: var(--c-warm); border: 1px solid var(--c-warm-line);
+        color: #6B4200; font-size: 0.92rem; }
+.support-bar a { color: #6B4200; font-weight: 700; }
+.support-bar .urgent { font-weight: 700; color: #8A1C1C; }
+
+/* Entrada de chat */
+[data-testid="stChatInput"] { border-radius: 18px; border: 1px solid var(--c-line);
+        box-shadow: 0 6px 24px rgba(36, 52, 71, 0.08); }
+[data-testid="stChatInput"] textarea { color: var(--c-ink); }
+[data-testid="stBottom"] > div { background: transparent; }
+
+/* Barra lateral */
+[data-testid="stSidebar"] { background: linear-gradient(180deg, #EAF6FB 0%, #E8F7F1 100%); border-right: 1px solid var(--c-line); }
+[data-testid="stSidebar"] .side-logo { display: block; margin: 4px auto 6px; width: 150px; }
+.status-card { padding: 10px 14px; border-radius: 14px; background: var(--c-card); border: 1px solid var(--c-line);
+        font-size: 0.9rem; color: var(--c-ink); margin-bottom: 8px; }
+.status-card .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; background: var(--c-mint); }
+.status-card.warn { background: var(--c-warm); border-color: var(--c-warm-line); }
+.status-card.warn .dot { background: var(--c-warm-line); }
+.status-card.active .dot { background: var(--c-blue-soft); }
+
+.app-footer { color: #8294A5; font-size: 0.75rem; text-align: center; padding-top: 24px; }
+
+@media (max-width: 640px) {
+  .hero { padding: 12px 14px; gap: 12px; } .hero img { width: 56px; height: 56px; } .hero h1 { font-size: 1.35rem; }
+}

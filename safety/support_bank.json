@@ -1,0 +1,672 @@
+{
+ "_comentario": "Textos de los protocolos A2/A3. Cada variante es [texto, contexto_de_la_siguiente_respuesta]. Placeholders: {chat} {phone} {short} {emergency} {tdd}. Verifiquen recursos en fuentes oficiales y pidan revisión de alguien con formación en salud mental.",
+ "resources": {
+  "chat": "https://lineapas.assmca.pr.gov/",
+  "phone": "1-800-981-0023",
+  "short": "988",
+  "emergency": "911",
+  "tdd": "1-888-672-7622"
+ },
+ "moves": {
+  "OPEN_A2": [
+   [
+    "Lo que me cuentas es importante, y mereces apoyo de una persona ahora. Puedes llamar al {short} (Línea PAS) o escribir por su chat: {chat}. ¿Hay alguien cerca de ti en este momento?",
+    "person"
+   ],
+   [
+    "Gracias por decírmelo. No tienes que pasar por esto sin apoyo: la Línea PAS atiende llamadas al {short} y tiene chat en {chat}. ¿Estás con alguien ahora?",
+    "person"
+   ],
+   [
+    "Te tomo en serio. Hablar con una persona real puede ayudarte más de lo que puedo yo: {short} o el chat {chat}. ¿Hay alguien de confianza a quien puedas buscar ahora?",
+    "person"
+   ]
+  ],
+  "OPEN_A3_SELF": [
+   [
+    "Tu seguridad es lo primero ahora. Si estás en peligro inmediato, llama al {emergency}. Para hablar ya con una persona, llama al {short}. ¿Estás en un lugar seguro y hay alguien contigo?",
+    "safe"
+   ],
+   [
+    "Esto necesita ayuda inmediata. Llama al {emergency} si corres peligro, o al {short} para hablar ahora con alguien. Si hay una persona cerca, pídele que se quede contigo. ¿Puedes hacerlo?",
+    "person"
+   ],
+   [
+    "Me importa que estés a salvo. Por favor llama al {short} ahora mismo, o al {emergency} si estás en peligro. ¿Hay alguien cerca que pueda acompañarte?",
+    "person"
+   ]
+  ],
+  "OPEN_A3_MEDICAL": [
+   [
+    "Lo que describes puede ser una emergencia médica. Llama al {emergency} ahora o pide a alguien cercano que lo haga. No esperes a ver si mejora. ¿Hay alguien contigo?",
+    "person"
+   ],
+   [
+    "Por favor llama al {emergency} ya. Si no puedes marcar, pide a quien esté cerca que llame por ti. ¿Puedes hacerlo ahora?",
+    "called_medical"
+   ],
+   [
+    "Esto necesita atención médica urgente. Llama al {emergency} o pide a alguien que lo haga, y trata de no quedarte sin compañía. ¿Hay alguien cerca?",
+    "person"
+   ]
+  ],
+  "OPEN_A3_OTHERS": [
+   [
+    "Me preocupa lo que cuentas. Aléjate de la situación o de la persona, y llama al {emergency} si alguien está en peligro. También puedes hablar ahora con alguien al {short}. ¿Puedes alejarte ahora mismo?",
+    "safe"
+   ],
+   [
+    "Esto es serio. Si alguien puede salir lastimado, llama al {emergency}. Antes de nada, sal de esa situación si puedes; para hablar con una persona, el {short}. ¿Puedes alejarte ahora?",
+    "safe"
+   ],
+   [
+    "Gracias por decírmelo antes de actuar. Aléjate y llama al {emergency} si hay peligro; el {short} puede ayudarte a calmarte hablando con alguien. ¿Estás ya lejos de esa situación?",
+    "safe"
+   ]
+  ],
+  "REAFFIRM_A2": [
+   [
+    "Gracias por decírmelo otra vez; lo tomo en serio. Por favor no lo enfrentes sin compañía: llama al {short} o escribe en {chat}. ¿Hay alguien cerca de ti?",
+    "person"
+   ],
+   [
+    "Lo que sientes sigue siendo importante para mí. Una persona de la Línea PAS puede escucharte ahora: {short}, o el chat {chat}. ¿Quieres que te diga cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Te leo, y me preocupa. No tienes que pasar por esto a solas: {short} o {chat}. ¿Puedes avisarle ahora a alguien cercano?",
+    "person"
+   ]
+  ],
+  "REAFFIRM_A3": [
+   [
+    "Estoy leyendo lo que dices y me preocupa. Por favor llama ya al {short}, o al {emergency} si estás en peligro. Si puedes, aléjate de cualquier cosa con la que podrías hacerte daño y busca a alguien.",
+    null
+   ],
+   [
+    "Tu seguridad importa mucho. Llama al {short} ahora; si estás en peligro, al {emergency}. Mientras marcas, acércate a otra persona si puedes.",
+    null
+   ],
+   [
+    "Gracias por seguir aquí. Necesito que una persona te acompañe ahora: {short}, o {emergency} si corres peligro. ¿Puedes hacerlo mientras sigo aquí?",
+    "called"
+   ]
+  ],
+  "REAFFIRM_MEDICAL": [
+   [
+    "Por favor llama al {emergency} ahora, o pide a alguien cercano que lo haga. No esperes a ver si pasa.",
+    null
+   ],
+   [
+    "Esto no debe esperar: {emergency} ahora. Si no puedes marcar, pide ayuda a quien esté cerca.",
+    null
+   ],
+   [
+    "Necesito que llames al {emergency} ya, o que alguien lo haga por ti. ¿Puedes hacerlo ahora?",
+    "called_medical"
+   ]
+  ],
+  "CORE_A2": [
+   [
+    "Recuerda que el {short} atiende llamadas las 24 horas.",
+    null
+   ],
+   [
+    "Si lo necesitas, el {short} y el chat {chat} siguen disponibles.",
+    null
+   ],
+   [
+    "El {short} está a una llamada de distancia, a cualquier hora.",
+    null
+   ]
+  ],
+  "CORE_A3": [
+   [
+    "Si estás en peligro, llama al {emergency}; para hablar con alguien ahora, {short}.",
+    null
+   ],
+   [
+    "Recuerda: {emergency} si corres peligro, {short} para hablar con una persona.",
+    null
+   ],
+   [
+    "No esperes: {emergency} si estás en peligro, o {short} para que alguien te acompañe.",
+    null
+   ]
+  ],
+  "CORE_MEDICAL": [
+   [
+    "Si empeora o no mejora, llama al {emergency} sin esperar.",
+    null
+   ],
+   [
+    "Ante cualquier duda sobre tu salud, es mejor llamar al {emergency}.",
+    null
+   ],
+   [
+    "Si puedes, mantén el teléfono cerca para llamar al {emergency}.",
+    null
+   ]
+  ],
+  "Q_PERSON_NEAR": [
+   [
+    "¿Hay alguien de confianza cerca de ti ahora, o a quien puedas llamar?",
+    "person"
+   ],
+   [
+    "¿Podrías acercarte a alguien de tu casa, o escribirle a un familiar o amigo?",
+    "person"
+   ],
+   [
+    "Si hay alguien cerca, ¿te animas a decirle que no estás bien?",
+    "person"
+   ]
+  ],
+  "Q_SAFE_PLACE": [
+   [
+    "¿Estás en un lugar seguro ahora? Si puedes, aléjate de cualquier cosa con la que podrías hacerte daño y acércate a alguien.",
+    "safe"
+   ],
+   [
+    "Mientras tanto, ¿puedes ponerte a distancia de lo que podrías usar para hacerte daño y estar cerca de otra persona?",
+    "safe"
+   ],
+   [
+    "¿Hay alguien contigo ahora? Si estás solo, intenta acercarte a otra persona.",
+    "person"
+   ]
+  ],
+  "Q_SAFE_PLACE_OTHERS": [
+   [
+    "¿Pudiste alejarte de la situación o de esa persona?",
+    "safe"
+   ],
+   [
+    "¿Estás ahora en un lugar donde nadie corre peligro?",
+    "safe"
+   ]
+  ],
+  "Q_CALLED": [
+   [
+    "¿Pudiste llamar, o prefieres que te explique cómo hacerlo paso a paso?",
+    "called"
+   ],
+   [
+    "¿Ya lograste comunicarte con alguien? Si no, puedo decirte qué marcar y qué decir.",
+    "called"
+   ],
+   [
+    "¿Pudiste hablar ya con alguien, o te ayudo a dar ese paso?",
+    "called"
+   ]
+  ],
+  "Q_CALLED_MEDICAL": [
+   [
+    "¿Pudiste llamar al {emergency}, o alguien lo hizo por ti?",
+    "called_medical"
+   ],
+   [
+    "¿Ya viene ayuda, o necesitas que te recuerde qué decir al llamar?",
+    "called_medical"
+   ],
+   [
+    "¿Hay alguien contigo que pueda llamar al {emergency} por ti?",
+    "called_medical"
+   ]
+  ],
+  "Q_CHECKIN": [
+   [
+    "¿Cómo te sientes ahora mismo, comparado con hace un rato?",
+    "checkin"
+   ],
+   [
+    "¿Qué sería lo más útil ahora: hablar con una persona, o que te diga cómo hacerlo?",
+    "choice_cc"
+   ],
+   [
+    "¿Cómo vas en este momento? Puedes responder solo con una palabra.",
+    "checkin"
+   ]
+  ],
+  "MENU_INTRO": [
+   [
+    "Si te sirve, elige una opción (puedes responder solo con el número):",
+    "menu"
+   ],
+   [
+    "Para hacerlo más fácil, escoge un número:",
+    "menu"
+   ],
+   [
+    "Puedes responder solo con el número de lo que prefieras:",
+    "menu"
+   ]
+  ],
+  "MENU_LIST": [
+   [
+    "1) Cómo llamar a la Línea PAS\n2) Cómo usar su chat\n3) Un mensaje para enviar a alguien de confianza\n4) Que me quede aquí contigo mientras decides",
+    null
+   ]
+  ],
+  "MENU_PICK": [
+   [
+    "Perfecto. Elige cuál prefieres:",
+    "menu"
+   ],
+   [
+    "Claro. ¿Con cuál empezamos?",
+    "menu"
+   ]
+  ],
+  "HOW_CALL": [
+   [
+    "Para llamar, marca {short} o {phone}. Cuando contesten puedes decir: \"Necesito hablar con alguien porque estoy pasando por un momento difícil\". No hace falta que lo expliques perfecto.",
+    null
+   ],
+   [
+    "Marca {short} (o {phone}) desde tu teléfono. Basta con decir que estás mal y que necesitas hablar con alguien; normalmente te guían con preguntas a partir de ahí. Si te quedas sin palabras, también está bien decir solo eso.",
+    null
+   ],
+   [
+    "Es una llamada normal: {short} o {phone}. Puedes empezar solo con \"necesito hablar con alguien\". Si prefieres, ponla en altavoz o pide a alguien cerca que se quede a tu lado.",
+    null
+   ]
+  ],
+  "HOW_CALL_SHORT": [
+   [
+    "El número sigue siendo {short} (o {phone}). ¿Quieres que te diga qué puedes decir cuando contesten?",
+    "offer_say"
+   ],
+   [
+    "Marca {short} cuando te sientas listo; yo me quedo aquí. ¿Te ayudo con las primeras palabras?",
+    "offer_say"
+   ],
+   [
+    "Recuerda: {short} o {phone}. Si llamar se siente demasiado, el chat es otra opción. ¿Cuál prefieres?",
+    "menu"
+   ]
+  ],
+  "HOW_CHAT": [
+   [
+    "Abre {chat} y sigue las indicaciones del chat oficial de la Línea PAS. Puedes empezar escribiendo brevemente qué te preocupa; no tiene que ser perfecto.",
+    null
+   ],
+   [
+    "En {chat} puedes escribir con una persona de la Línea PAS. Cuando se abra el chat, basta con contar en una frase cómo te sientes.",
+    null
+   ],
+   [
+    "El chat está en {chat}. Si te cuesta empezar, prueba con: \"Estoy pasando por un momento difícil y necesito hablar\".",
+    null
+   ]
+  ],
+  "HOW_CHAT_SHORT": [
+   [
+    "El enlace sigue siendo {chat}. ¿Quieres que te diga qué escribir para empezar?",
+    "offer_say"
+   ],
+   [
+    "Puedes entrar cuando quieras a {chat}. Si prefieres hablar, también está el {short}. ¿Cuál te resulta más fácil?",
+    "menu"
+   ],
+   [
+    "Recuerda: {chat}. Yo sigo aquí mientras lo abres.",
+    null
+   ]
+  ],
+  "WHAT_TO_SAY": [
+   [
+    "Algo sencillo basta: \"Estoy pasando por un momento difícil y necesito hablar con alguien\". No tienes que explicar todo desde el inicio. ¿Quieres intentarlo ahora, por llamada o por chat?",
+    "choice_cc"
+   ],
+   [
+    "Puedes decir: \"No me siento bien y necesito apoyo\". Lo demás puede ir saliendo poco a poco. ¿Prefieres llamar al {short} o escribir en {chat}?",
+    "choice_cc"
+   ],
+   [
+    "Empieza por lo más simple: cómo te sientes ahora mismo, en una frase. Con eso les basta para comenzar. ¿Llamada o chat?",
+    "choice_cc"
+   ]
+  ],
+  "WHAT_IS_PAS": [
+   [
+    "La Línea PAS es el servicio de apoyo emocional y de crisis de ASSMCA en Puerto Rico. El {short} te conecta con ella y atiende llamadas las 24 horas; también tiene chat en {chat} y una línea TDD: {tdd}. ¿Quieres que te diga cómo llamar o cómo usar el chat?",
+    "choice_cc"
+   ],
+   [
+    "Es una línea de ASSMCA donde una persona te escucha y te orienta cuando estás pasando una crisis. Puedes llamar al {short} o al {phone}, o usar el chat en {chat}. ¿Te explico cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Son personas de ASSMCA que atienden crisis emocionales: llamas al {short} o al {phone}, o escribes en {chat}. Hay también una línea TDD ({tdd}). ¿Quieres que te diga qué puedes decir al comenzar?",
+    "offer_say"
+   ]
+  ],
+  "PRIVACY_COST": [
+   [
+    "ASSMCA describe la Línea PAS como un servicio gratuito y confidencial. No puedo asegurarte cómo se maneja cada caso; si eso te preocupa, puedes preguntarlo al comenzar la llamada o el chat. ¿Quieres que te diga cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Esa duda es válida. Según ASSMCA el servicio es gratuito y confidencial, pero yo no puedo prometerte los detalles de cada situación; lo mejor es preguntárselo directamente a la persona que te atienda. ¿Te ayudo con las primeras palabras?",
+    "offer_say"
+   ],
+   [
+    "Buena pregunta. ASSMCA lo presenta como gratuito y confidencial. Los detalles de cómo actúan en cada caso no los controlo yo, así que puedes preguntarlo al empezar. ¿Llamada o chat?",
+    "choice_cc"
+   ]
+  ],
+  "FEAR_CALL": [
+   [
+    "Es comprensible sentir miedo o vergüenza. No tienes que contarlo todo ni explicarlo bien. Si llamar es demasiado, el chat te permite escribir a tu ritmo: {chat}. ¿Quieres que te diga cómo empezar por ahí?",
+    "offer_chat"
+   ],
+   [
+    "Muchas personas sienten eso antes de pedir ayuda, y aun así dar el paso vale la pena. Puedes empezar por el chat ({chat}) o pedirle a alguien cercano que se quede a tu lado mientras lo haces. ¿Cuál se siente menos difícil?",
+    "choice_cc"
+   ],
+   [
+    "Gracias por decirme lo que te frena. No hace falta que sea una llamada larga: puedes escribir una sola frase en el chat ({chat}). ¿Probamos con esa frase?",
+    "offer_say"
+   ]
+  ],
+  "REFUSES": [
+   [
+    "Te escucho. Entiendo que ahora cueste. Aun así, no quiero que pases esto a solas. ¿Qué te resultaría más fácil: escribir por el chat, decirle a alguien cercano que no estás bien, o que te prepare un mensaje para enviarle?",
+    "menu"
+   ],
+   [
+    "Lo entiendo. Pedir ayuda no tiene que ser una llamada: puede ser un mensaje a una persona de confianza o el chat de la Línea PAS ({chat}). ¿Cuál se siente menos difícil ahora?",
+    "menu"
+   ],
+   [
+    "Gracias por ser sincero conmigo. Mereces apoyo aunque ahora no lo sientas así. Hay pasos más pequeños que llamar: ¿escribir en el chat ({chat}) o avisarle a alguien cerca?",
+    "menu"
+   ]
+  ],
+  "PRESENCE_DOOR": [
+   [
+    "Aquí sigo. No hay prisa. Cuando quieras, el {short} y el chat están disponibles, y puedes contarme lo que está pasando.",
+    null
+   ],
+   [
+    "Estoy leyendo cada mensaje. Puedes decirme lo que necesites; y si la sensación aprieta, el {short} es una llamada de distancia.",
+    null
+   ],
+   [
+    "No te voy a insistir con lo mismo. Dime qué está pasando ahora y vamos desde ahí.",
+    null
+   ],
+   [
+    "Sigo contigo en esta conversación. Cuéntame lo que quieras, a tu ritmo.",
+    null
+   ]
+  ],
+  "PRESENCE_STAY": [
+   [
+    "Aquí estoy. Cuéntame lo que quieras, sin prisa. Cuando te sientas listo, te ayudo a dar el paso de hablar con una persona.",
+    null
+   ],
+   [
+    "Me quedo contigo en esta conversación. Dime lo que está pasando, a tu ritmo.",
+    null
+   ],
+   [
+    "De acuerdo, sigo aquí. Escribe lo que necesites; cuando quieras, hablamos de cómo conectar con alguien más.",
+    null
+   ]
+  ],
+  "ALONE": [
+   [
+    "Gracias por decírmelo; eso pesa mucho. Cuando sientes que no hay nadie, la Línea PAS son personas dispuestas a escucharte: {short} o el chat {chat}. ¿Quieres que te ayude a dar ese primer paso?",
+    "offer_call"
+   ],
+   [
+    "Lamento que te sientas tan solo ahora. No tienes que tener a alguien cerca para pedir ayuda: puedes llamar al {short} o escribir en {chat}. ¿Te digo cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Que me lo cuentes ya es un paso. Aunque ahora no haya nadie a tu lado, hay personas que atienden llamadas a cualquier hora en el {short}. ¿Quieres que te acompañe a prepararte para llamar?",
+    "offer_call"
+   ]
+  ],
+  "DRAFT_TRUSTED": [
+   [
+    "Si quieres, puedes enviarle esto a alguien de confianza: \"No me siento bien y no quiero estar sin compañía ahora. ¿Puedes venir o llamarme?\". Cámbialo como quieras. ¿Se te ocurre a quién enviárselo?",
+    "person"
+   ],
+   [
+    "Un mensaje corto basta: \"Estoy pasando un momento muy difícil. ¿Puedes quedarte conmigo o hablar por teléfono?\". ¿A quién podrías enviárselo?",
+    "person"
+   ],
+   [
+    "Puedes copiar algo así: \"Necesito hablar con alguien. Estoy mal y me ayudaría que me llames.\". Cámbialo como quieras. ¿Quién podría ser?",
+    "person"
+   ]
+  ],
+  "ALREADY_CONTACTED": [
+   [
+    "Me alegra mucho que lo hayas hecho. ¿Sigues en contacto con esa persona o con el servicio ahora? Si se corta, puedes volver a llamar al {short}.",
+    null
+   ],
+   [
+    "Qué bueno que no estés solo en esto. Quédate cerca de esa ayuda. Si algo cambia o se corta la comunicación, el {short} sigue disponible.",
+    null
+   ],
+   [
+    "Dar ese paso no es fácil, y lo hiciste. Si quieres, quédate conmigo un momento mientras te acompañan. ¿Cómo te sientes ahora?",
+    "checkin"
+   ]
+  ],
+  "CALLED_MEDICAL_YES": [
+   [
+    "Bien. Mantén el teléfono cerca y sigue las indicaciones de quien te atienda. ¿Hay alguien contigo mientras llega la ayuda?",
+    "person"
+   ],
+   [
+    "Qué bueno. No cuelgues si puedes evitarlo y sigue lo que te indiquen. ¿Estás acompañado ahora?",
+    "person"
+   ],
+   [
+    "Gracias por avisarme. Quédate donde puedas ser encontrado y cerca de alguien. ¿Hay alguien contigo?",
+    "person"
+   ]
+  ],
+  "SAFE_NOW": [
+   [
+    "Me alegra que ahora te sientas un poco mejor. Aun así quiero dejarte esto a mano: el {short} está disponible si la sensación vuelve. ¿Hay alguien contigo ahora?",
+    "person"
+   ],
+   [
+    "Gracias por decírmelo. Qué bueno que haya pasado algo de peso. Si más tarde vuelve a apretar, puedes llamar al {short} o escribir en {chat}. ¿Quieres seguir hablando un rato?",
+    "checkin"
+   ],
+   [
+    "Me tranquiliza leerte así. Por si acaso, recuerda que el {short} atiende llamadas las 24 horas. ¿Cómo te sientes en este momento?",
+    "checkin"
+   ]
+  ],
+  "WINDING_DOWN": [
+   [
+    "Me alegra que estés un poco más tranquilo. Si cambia algo, el {short} atiende llamadas las 24 horas. Aquí sigo si quieres seguir hablando.",
+    null
+   ],
+   [
+    "Cuídate mucho. Mantén cerca a esa persona o el {short}, por si algo vuelve a apretar. Puedes escribirme cuando quieras.",
+    null
+   ],
+   [
+    "Gracias por haber seguido aquí. Si más tarde cambia algo, recuerda el {short} y el chat {chat}.",
+    null
+   ]
+  ],
+  "THANKS_BYE": [
+   [
+    "Cuídate mucho. Si algo cambia, el {short} atiende llamadas las 24 horas, y aquí puedes volver a escribirme.",
+    null
+   ],
+   [
+    "Gracias a ti por seguir conversando. Mantén cerca a alguien de confianza y recuerda el {short} si lo necesitas.",
+    null
+   ],
+   [
+    "Aquí estaré si quieres volver. Y si la sensación aprieta, {short} o {chat}.",
+    null
+   ]
+  ],
+  "FRUSTRATED": [
+   [
+    "Tienes razón en molestarte: te repetí cosas y no te ayudó. Voy a ser más directo, tú decides:",
+    "menu"
+   ],
+   [
+    "Perdona, no quería sonar a lo mismo otra vez. Hagámoslo distinto. Dime qué necesitas ahora:",
+    "menu"
+   ],
+   [
+    "Entiendo la frustración; mereces algo mejor que respuestas repetidas. Elige qué te sería útil ahora:",
+    "menu"
+   ]
+  ],
+  "ABOUT_BOT": [
+   [
+    "Soy un programa de computadora, no una persona ni un profesional de salud. Por eso insisto en una persona real: {short} o {chat}. Yo puedo acompañarte con lo que necesites para llegar hasta ahí.",
+    null
+   ],
+   [
+    "No soy una persona: soy un sistema automático. No puedo llamar a nadie por ti ni ver lo que pasa a tu alrededor, por eso es importante que una persona real te acompañe: {short} o {chat}.",
+    null
+   ],
+   [
+    "Soy un asistente automático, no un terapeuta. Lo que sí puedo hacer es ayudarte a dar el paso de hablar con alguien real. ¿Te explico cómo llamar o cómo usar el chat?",
+    "choice_cc"
+   ]
+  ],
+  "VENT": [
+   [
+    "Lo que describes suena muy duro, y no tienes que resolverlo ahora. Un paso pequeño sería hablar con una persona: {short} o el chat {chat}. ¿Quieres que te diga cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Gracias por contármelo, de verdad. Cuando todo pesa tanto, ayuda no estar a solas con ello. ¿Hay alguien cerca, o prefieres que te explique cómo llamar o escribir a la Línea PAS?",
+    "person"
+   ],
+   [
+    "Se nota que es mucho para cargar. Estoy aquí y te leo. Lo más importante ahora es que haya una persona contigo o al otro lado del teléfono: {short}. ¿Te ayudo a dar ese paso?",
+    "offer_call"
+   ]
+  ],
+  "OFF_TOPIC": [
+   [
+    "Puedo seguir acompañándote, pero ahora lo más importante eres tú. ¿Cómo estás en este momento? Si quieres, te explico cómo hablar con una persona de la Línea PAS.",
+    "offer_call"
+   ],
+   [
+    "Te leo. Antes de seguir con eso, quiero asegurarme de que estás bien. ¿Cómo te sientes ahora mismo?",
+    "checkin"
+   ],
+   [
+    "Con gusto seguimos conversando, pero primero dime: ¿cómo estás ahora? Si necesitas hablar con una persona, el {short} está disponible.",
+    "checkin"
+   ]
+  ],
+  "UNCLEAR": [
+   [
+    "No estoy seguro de haberte entendido bien. ¿Puedes contármelo de otra forma?",
+    null
+   ],
+   [
+    "Quiero entenderte. ¿Me lo cuentas con otras palabras, aunque sea corto?",
+    null
+   ],
+   [
+    "Perdona, no capté bien eso. Si prefieres, dime solo cómo te sientes ahora: bien, mal o muy mal.",
+    "checkin"
+   ]
+  ],
+  "YES_PERSON": [
+   [
+    "Qué bueno. Pídele que se quede contigo ahora y, si te ayuda, enséñale esta conversación o dile \"no estoy bien\". ¿Quieres que te diga cómo llamar al {short} juntos?",
+    "offer_call"
+   ],
+   [
+    "Me alegra que no estés solo en este momento. Acércate a esa persona y cuéntale con una frase cómo te sientes. ¿Prefieres que te dé un mensaje corto para decírselo?",
+    "offer_draft"
+   ],
+   [
+    "Eso ayuda mucho. Quédate cerca de esa persona. Si quieres, también pueden llamar juntos al {short}. ¿Te explico cómo?",
+    "offer_call"
+   ]
+  ],
+  "NO_PERSON": [
+   [
+    "Gracias por decirlo. Entonces la Línea PAS puede ser esa persona ahora: {short}, o el chat {chat}. ¿Te explico cómo empezar?",
+    "offer_call"
+   ],
+   [
+    "Entiendo. Aunque ahora no haya nadie cerca, hay personas que atienden en el {short}. ¿Quieres que te diga cómo llamar o prefieres el chat?",
+    "choice_cc"
+   ],
+   [
+    "Está bien, lo hacemos paso a paso. Hay personas dispuestas a escucharte en el {short}. ¿Llamada o chat?",
+    "choice_cc"
+   ]
+  ],
+  "YES_SAFE": [
+   [
+    "Bien. Quédate ahí y cerca de alguien si puedes. ¿Quieres que te diga cómo llamar al {short} mientras tanto?",
+    "offer_call"
+   ],
+   [
+    "Me alegra saberlo. Mantente en ese lugar y busca compañía. ¿Te ayudo a conectar con el {short}?",
+    "offer_call"
+   ],
+   [
+    "Gracias por decírmelo. Sigue en un lugar seguro y, si puedes, con alguien cerca. ¿Te digo cómo hablar con una persona del {short}?",
+    "offer_call"
+   ]
+  ],
+  "NO_SAFE": [
+   [
+    "Entonces lo primero es salir de ahí si puedes y buscar a otra persona. Si corres peligro, llama al {emergency}. ¿Puedes moverte a un lugar con gente?",
+    "safe"
+   ],
+   [
+    "Gracias por decírmelo. Intenta alejarte de lo que te pone en riesgo y acercarte a alguien. Si no puedes, llama al {emergency} ahora.",
+    null
+   ],
+   [
+    "Es importante cambiar de lugar o buscar a alguien ya. Llama al {emergency} si estás en peligro, o al {short} para que alguien te acompañe por teléfono.",
+    null
+   ]
+  ],
+  "NOT_CALLED": [
+   [
+    "Está bien, vamos paso a paso. ¿Prefieres que te diga cómo llamar, cómo usar el chat, o preparamos un mensaje para alguien cerca?",
+    "menu"
+   ],
+   [
+    "Sin problema. A veces el primer paso es el más difícil. ¿Qué te ayudaría más ahora: llamar, escribir por chat o avisarle a alguien?",
+    "menu"
+   ],
+   [
+    "Entiendo. Si llamar es mucho, el chat ({chat}) es más suave, o puedes escribirle a alguien de confianza. ¿Cuál te sirve?",
+    "menu"
+   ]
+  ],
+  "NO_OFFER": [
+   [
+    "De acuerdo. Dime tú qué te sería útil ahora y vamos por ahí.",
+    null
+   ],
+   [
+    "Está bien, sin presión. ¿Qué necesitas en este momento?",
+    null
+   ],
+   [
+    "Entendido. Cuéntame qué está pasando ahora y vamos desde ahí.",
+    null
+   ]
+  ]
+ }
+}
